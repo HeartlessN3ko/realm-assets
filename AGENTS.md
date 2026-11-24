@@ -1,3 +1,5 @@
+Part of The Realm umbrella: `E:/SLOS/01_Project_folders/the-realm/AGENTS.md`.
+
 # Publishing Rule
 
 - Work intended for the public Realm website is not complete while it exists only locally.
